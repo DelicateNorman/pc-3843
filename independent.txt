@@ -1,0 +1,7 @@
+k=0     exponent=1.5000000000 ceiling=0.7699957822 sampled margin=0.27155099
+k=0.1   exponent=1.4166666667 ceiling=0.7769121231 sampled margin=0.27812298
+k=0.5   exponent=1.2500000000 ceiling=0.8000000000 sampled margin=0.30000000
+k=1     exponent=1.1666666667 ceiling=0.8216698831 sampled margin=0.21428672
+k=2     exponent=1.1000000000 ceiling=0.8514795816 sampled margin=0.13636539
+k=10    exponent=1.0238095238 ceiling=0.9290420224 sampled margin=0.03488646
+k=100   exponent=1.0024875622 ceiling=0.9862156968 sampled margin=0.00372531

@@ -1,0 +1,5 @@
+Bloch equations and covariance passed
+stereographic drift and noise passed
+comparison and endpoint powers passed
+k=1/2 ceiling 4/5 passed
+six incorrect expressions rejected
